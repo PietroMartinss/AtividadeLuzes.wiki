@@ -1,3 +1,14 @@
+
+<img width="442" height="144" alt="01_configuracoes" src="https://github.com/user-attachments/assets/54243747-6588-4d46-9304-836583324254" />
+<img width="931" height="451" alt="01_directional_light" src="https://github.com/user-attachments/assets/4bc96a3f-7d5d-4bc8-8755-8190382a2117" />
+<img width="430" height="655" alt="02_configuracoes" src="https://github.com/user-attachments/assets/09a69ff0-5e63-4468-ae15-06804ec98868" />
+<img width="958" height="456" alt="02_spot_light" src="https://github.com/user-attachments/assets/1dd3859c-ae98-4ca4-b391-8e856e5889ef" />
+<img width="444" height="556" alt="03_configuracoes" src="https://github.com/user-attachments/assets/67c46dec-4e6d-4eec-88c8-d20c11069863" />
+<img width="962" height="512" alt="03_point_light" src="https://github.com/user-attachments/assets/0b6217cf-7a08-4756-a9de-f32156258678" />
+<img width="442" height="588" alt="04_configuracoes" src="https://github.com/user-attachments/assets/4ac04b82-f961-4096-b349-5b18f88f6cd4" />
+<img width="954" height="528" alt="04_spot_light" src="https://github.com/user-attachments/assets/8f67fd3c-1471-4ddf-a5fa-56b25da4e1ed" />
+<img width="439" height="715" alt="05_configuracoes" src="https://github.com/user-attachments/assets/2d52d8ed-57b2-4e85-9df3-454157fb9a0c" />
+<img width="948" height="519" alt="05_directional_light" src="https://github.com/user-attachments/assets/f64629b3-1c3b-4919-8e0c-1d7dd74d2ca4" />
 # Wiki — Iluminação da Cena
 
 ## Visão geral
