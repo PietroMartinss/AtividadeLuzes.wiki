@@ -45,6 +45,7 @@ A **Spot Light** emite luz em uma direção específica, formando um cone de ilu
 
 - **Modo:** Realtime
 - **Cor:** Vermelha
+
 - **Intensidade:** 1140,3
 - **Indirect Multiplier:** 47,1
 - **Range:** 21,56
@@ -143,3 +144,15 @@ A utilização de **Soft Shadows** faz com que as bordas das sombras sejam mais 
 
 ---
 
+## 6. <img width="901" height="545" alt="6-pointlight" src="https://github.com/user-attachments/assets/051179d7-a754-4355-8a15-04c542514c0d" />
+<img width="451" height="594" alt="6  config" src="https://github.com/user-attachments/assets/d01b4f34-2d79-4fbc-8f55-4d9fbc5ce9fe" />
+
+### Configurações
+
+- **Modo:** Baked
+- **Intensidade:** 1
+- **Indirect Multiplier:** 1
+- **Shadow Type:** No Shadows
+
+### Alteração na cena
+Ao colocar uma point light no interior da casa, sua cor suave e amarelada deixa o ambiente interno com uma vibe **cozy** e confortavel.
